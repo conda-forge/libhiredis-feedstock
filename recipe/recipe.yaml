@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.5.0"
+  version: "1.5.1"
 
 package:
   name: libhiredis
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/redis/hiredis/archive/v${{ version }}.tar.gz
-  sha256: eec7ef8641d221e144a58d5ef8d733c8c75c7fd487097a233aacb4fa33981cfb
+  sha256: f5ec19151c0f4f15ca018c22b17b6f6739a672a4fc0c085b692aef69a154ebef
   patches:
     - hiredis-1.1.0-disable-network-tests.patch
 
